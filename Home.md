@@ -7,5 +7,5 @@ The Project Webpage: [TELE4642 Project - Network Control and Monitoring](https:/
 ## Content
 - [Home](Home)
 - [About](About)
-  - [System Topology](<System Topology>)
-- [REST API Documentation](<REST API Documentation>)
+  - [System Topology](<System-Topology>)
+- [REST API Documentation](<REST-API-Documentation>)
