@@ -223,7 +223,7 @@ PUT /flow/switches
 
 set flow rules for the switch
 ``` cmd
-PUT -d '"table_id": <tableID>, "priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>
+PUT -d '"table": <tableID>, "priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>
 ```
 
 set flow rules for the routing table
