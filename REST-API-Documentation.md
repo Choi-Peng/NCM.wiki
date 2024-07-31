@@ -223,12 +223,12 @@ PUT /flow/switches
 
 set flow rules for the switch
 ``` cmd
-PUT -d '"table": <tableID>, "priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>
+PUT -d '"cookie":"<cookie>","table": <tableID>, "priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>
 ```
 
 set flow rules for the routing table
 ``` cmd
-PUT -d '"priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>/<tableID>
+PUT -d '"cookie":"<cookie>","priority": <priority>, "match": {"<matchType>": "matchValue"}, "actions": ["<actions>"]' /flow/switches/<dpid>/<tableID>
 ```
 
 `<matchType>`: `ip,nw_dst`, `dl_src`, `dl_dst`...  
