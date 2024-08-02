@@ -8,4 +8,6 @@ The Project Webpage: [TELE4642 Project - Network Control and Monitoring](https:/
 - [Home](Home)
 - [About](About)
   - [System Topology](<System-Topology>)
-- [REST API Documentation](<REST-API-Documentation>)
+- Documentation
+  - [REST API Documentation](<REST-API-Documentation>)
+  - [Flask Application Documentation](<Flask-Application-Documentation>)
